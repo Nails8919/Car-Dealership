@@ -14,19 +14,35 @@ function App() {
       </div> {/* Welcome Text Container End */}
       <div className="bg-fuchsia-300 flex justify-around text-black p-4 rounded-lg">
         <div className="flex">
-          <div>This is sample text
-            <div>
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam sed eligendi enim. Porro quibusdam voluptas nihil voluptates quod non, nemo nisi iure unde amet cum. Nobis doloribus repellendus totam maiores.</div>
+          <div>
+            <p className="text-2xl">
+              This is sample text
+            </p>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam sed eligendi enim. Porro quibusdam voluptas nihil voluptates quod non, nemo nisi iure unde amet cum. Nobis doloribus repellendus totam maiores.
+            </p>
           </div>
-          <div>This is more Sample Text
-            <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos odit, velit dolorum quasi provident veritatis perspiciatis atque explicabo maiores natus delectus soluta debitis? Rerum nemo doloremque id minus eius architecto?</div>
+          <div>
+            <p className="text-2xl">
+              This is more Sample Text
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos odit, velit dolorum quasi provident veritatis perspiciatis atque explicabo maiores natus delectus soluta debitis? Rerum nemo doloremque id minus eius architecto?
+            </p>
           </div>
-          <div className="">This is even more Sample text
-            <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint iure, esse quas officiis ab, illo iusto expedita dignissimos provident saepe doloremque! Aspernatur dolorem suscipit nam voluptate quos soluta ipsam ducimus!</div>
+          <div>
+            <p className="text-2xl">
+              This is even more Sample text
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint iure, esse quas officiis ab, illo iusto expedita dignissimos provident saepe doloremque! Aspernatur dolorem suscipit nam voluptate quos soluta ipsam ducimus!
+            </p>
           </div>
+
         </div>
       </div>
-    </div> /* main container end */
+
+    </div > /* main container end */
   );
 }
 
